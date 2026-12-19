@@ -1,0 +1,10 @@
+SIMULADOR HORIZONTE PRO - VERSÃO ANDROID (app instalável / PWA)
+
+1) Envie TODOS os arquivos desta pasta para o seu repositório do GitHub (Add file > Upload files),
+   substituindo o index.html antigo. Não esqueça: sw.js, manifest.webmanifest e os 3 ícones.
+2) Espere 1 a 2 minutos e abra https://hgl23rj.github.io/Horizon-3D-Pro-/ no Chrome do Android.
+3) Toque nos três pontinhos do Chrome > "Instalar app" (ou "Adicionar à tela inicial").
+   O jogo vira um ícone, abre em tela cheia e, depois da primeira abertura com internet, também funciona offline.
+4) Para gerar um APK de verdade: acesse pwabuilder.com, cole o link acima e escolha Android.
+
+© 2026 Dr. Francisco Lima. Todos os direitos reservados.
